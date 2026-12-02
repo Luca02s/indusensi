@@ -1,0 +1,11 @@
+/* Alto contraste: classe .alto-contraste no <html> (botão no header, salvo no localStorage).
+   Como todas as cores vêm de variáveis, basta trocar as variáveis e reforçar bordas e foco. */
+html.alto-contraste{--bg:#000;--sup:#000;--sup2:#1c1c1c;--bord:#fff;--bord-f:#fff;--tx:#fff;--mut:#fff;--ac:#ffe600;--ac-f:#2b2600;--ac-tx:#000;
+  --ok:#6dff9c;--at:#ffe600;--cr:#ff9a90;--off:#fff;--ok-d:#6dff9c;--at-d:#ffe600;--cr-d:#ff9a90;--off-d:#fff;--at-f:#2b2600;--cr-f:#3d0f0b}
+html.alto-contraste a{text-decoration:underline}
+html.alto-contraste .btn,html.alto-contraste .tag,html.alto-contraste input,html.alto-contraste select,html.alto-contraste textarea{border-width:2px}
+html.alto-contraste :focus-visible{outline:4px solid #ffe600;outline-offset:2px}
+html.alto-contraste .hero,html.alto-contraste .cab{background-image:none}
+html.alto-contraste .btn:hover{background:#fff;color:#000;border-color:#fff}
+html.alto-contraste .aviso{background:#fff;color:#000}
+html.alto-contraste .ruler{display:none}

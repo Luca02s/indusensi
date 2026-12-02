@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fale com a equipe · InduSense</title><meta name="description" content="InduSense é uma plataforma SaaS que monitora temperatura e vibração de equipamentos industriais, avisa quando uma leitura passa do limite e ajuda a planejar a manutenção antes da parada.">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/publico.css"><link rel="stylesheet" href="css/contato.css"><link rel="stylesheet" href="css/alto-contraste.css"><link rel="icon" href="img/icone.svg" type="image/svg+xml"></head>
+<body data-area="publico" data-pag="contato" data-raiz="">
+<main id="conteudo" tabindex="-1">
+<header class="cab"><div class="wrap"><h1>Fale com a equipe</h1><p>Conte sobre a sua operação para solicitar uma proposta comercial ou tirar dúvidas.</p></div></header>
+<div class="wrap pg2"><div>
+<div id="resumo" class="card" hidden><h2>Itens da sua proposta</h2><p id="resumo-t"></p></div>
+<p class="leg">Todos os campos são obrigatórios, exceto os marcados como opcionais.</p></div>
+<div><form id="form-piloto" class="card" method="post" novalidate>
+<noscript><p class="falha">Ative o JavaScript no navegador para enviar o formulário.</p></noscript>
+<fieldset id="campos-contato" class="campos-contato">
+<legend class="sr">Dados da solicitação</legend>
+<div><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" maxlength="120" required aria-describedby="e-nome"><span class="erro" id="e-nome"></span></div>
+<div><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" required aria-describedby="e-empresa"><span class="erro" id="e-empresa"></span></div>
+<div><label for="email">E-mail corporativo</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" required aria-describedby="e-email"><span class="erro" id="e-email"></span></div>
+<div><label for="telefone">Telefone ou WhatsApp, com DDD</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" maxlength="30" required aria-describedby="e-telefone"><span class="erro" id="e-telefone"></span></div>
+<div><label for="cargo">Cargo (opcional)</label><input id="cargo" name="cargo" type="text" autocomplete="organization-title" maxlength="80" aria-describedby="e-cargo"><span class="erro" id="e-cargo"></span></div>
+<div><label for="equip">Nº de equipamentos (opcional)</label><input id="equip" name="equip" type="text" inputmode="numeric" maxlength="6" aria-describedby="e-equip"><span class="erro" id="e-equip"></span></div>
+<div class="largo"><label for="assunto">Assunto</label><select id="assunto" name="assunto" required aria-describedby="e-assunto"><option value="">Selecione um assunto</option><option>Solicitar proposta comercial</option><option>Kits de sensores</option><option>Instalação e implantação</option><option>Dúvidas sobre a plataforma</option><option>Outro assunto</option></select><span class="erro" id="e-assunto"></span></div>
+<div class="largo"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" maxlength="3000" required aria-describedby="e-mensagem"></textarea><span class="erro" id="e-mensagem"></span></div>
+<div class="largo"><div class="chk gap"><input type="checkbox" id="lgpd" name="lgpd" required aria-describedby="e-lgpd"><label for="lgpd">Concordo em usar estes dados apenas para contato sobre a minha solicitação (LGPD).</label></div><span class="erro" id="e-lgpd"></span></div>
+<div class="isca" aria-hidden="true"><label for="gotcha">Não preencha este campo</label><input id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+</fieldset>
+<p id="falha-envio" class="falha" role="alert" hidden></p>
+<p id="andamento" class="leg" role="status"></p>
+<button class="btn" type="submit" id="enviar-contato" disabled>Solicitar proposta</button>
+</form>
+<div id="ok" class="card" tabindex="-1" hidden aria-labelledby="h-ok"><h2 id="h-ok">Solicitação enviada</h2><p id="ok-t"></p><button type="button" class="btn sec" id="nova">Enviar outra mensagem</button></div></div></div></main>
+<script src="js/acessibilidade.js"></script><script src="js/menu.js"></script><script src="js/interacao.js"></script><script src="js/carrinho.js"></script><script src="js/contato-config.js"></script><script src="js/formulario.js"></script></body></html>

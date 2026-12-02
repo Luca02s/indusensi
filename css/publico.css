@@ -1,0 +1,138 @@
+/* Site público. Mobile-first: base = celular; 768px = tablet; 1100px = desktop largo. */
+.topo{position:sticky;top:0;z-index:40}
+#nav a{min-width:var(--alvo);justify-content:center}
+.rod a{min-width:var(--alvo)}
+@media (max-width:767px){.barra{column-gap:.25rem}.barra .logo{margin-right:auto}#mb{font-size:0;width:var(--alvo);padding:0;gap:0}}
+#cont{min-width:var(--e3);justify-content:center;color:var(--tx)}
+/* Seções: régua fina + número em mono + título */
+section.sec{padding-block:var(--e8)}
+.sec-h{display:flex;align-items:baseline;gap:var(--e3);padding-top:var(--e2);border-top:1px solid var(--bord-f);margin-bottom:var(--e6)}
+.sec-n{font:500 var(--t0)/1 var(--mono);color:var(--mut);margin:0}
+.ruler{height:var(--e2);background:url("../img/regua.svg") repeat-x left top}
+.gap{margin-top:var(--e3)}
+/* Hero assimétrico: mensagem e botões à esquerda, painel do produto sangrando pela borda direita */
+.hero{background:var(--bg) url("../img/grade.svg");border-bottom:1px solid var(--bord);overflow:hidden}
+.hero-g{display:grid;gap:var(--e6);padding-top:var(--e6)}
+.hero-tx{max-width:36rem}
+.hero h1{font-size:clamp(2rem,8.5vw,3.25rem);margin-bottom:var(--e3)}
+.hero h1 span{display:block}
+.hero .sub{font-size:var(--t2);color:var(--mut);max-width:32rem;margin:0}
+.btn.grande{min-height:3.5rem;padding-inline:var(--e3);font-size:var(--t1)}
+.hero .para{font-size:var(--t0);color:var(--mut);border-top:1px solid var(--bord-f);padding-top:var(--e2);margin:0;max-width:32rem}
+.hero-fig{margin:0 calc(-1 * var(--sangria)) 0 0;border:1px solid var(--bord-f);border-right:0;border-bottom:0;background:var(--sup);overflow:hidden}
+.hero .hero-fig svg{width:122.8%;max-width:none}
+.hero-fig figcaption{border-top:1px solid var(--bord);padding:var(--e1) var(--e2);font-size:var(--t0);color:var(--mut)}
+/* 01 Destaques: lista técnica, cada linha com um exemplo de leitura */
+.intro{font:400 var(--t2)/1.5 var(--sans);color:var(--mut);max-width:40rem;margin-bottom:var(--e4)}
+.sol{list-style:none;margin:0;padding:0;border-top:1px solid var(--bord-f)}
+.sol>li{display:grid;grid-template-columns:var(--e4) minmax(0,1fr);column-gap:var(--e2);row-gap:var(--e1);padding:var(--e3) 0;border-bottom:1px solid var(--bord)}
+.sol-ic{color:var(--ac)}.sol h3{align-self:center}
+.sol p,.leitura{grid-column:2;margin:0}.sol p{color:var(--mut);max-width:48ch}
+.leitura{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e1) var(--e3);margin-top:var(--e1);padding:var(--e2);background:var(--sup);border:1px solid var(--bord);border-radius:var(--r2);font:400 var(--t0)/1.5 var(--mono)}
+.leitura>span{display:inline-flex;align-items:center;gap:var(--e1)}.leitura b{font-weight:500}
+.leitura .v{font-size:var(--t3);font-weight:500;align-items:baseline;gap:.25rem}.leitura small{font-size:var(--t-1);font-weight:400;color:var(--mut)}
+.leitura ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--bord-f)}
+.leitura ol li{position:relative;padding-left:var(--e2)}
+.leitura ol li::before{content:"";position:absolute;left:-.25rem;top:.5rem;width:var(--e1);height:var(--e1);background:var(--ac)}
+.leitura .mini{width:100%;max-width:15rem;height:auto}
+.chamada{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2) var(--e3);margin:var(--e4) 0 0}
+/* 02 Problema: editorial, sem caixas */
+.edit{display:grid;gap:var(--e4)}
+.frase{font:600 clamp(1.75rem,3.4vw,2.75rem)/1.15 var(--head);letter-spacing:-.01em;max-width:22em;margin:0}
+.regua{list-style:none;margin:0;padding:0;border-top:1px solid var(--bord-f)}
+.regua li{padding:var(--e3) 0;border-bottom:1px solid var(--bord)}
+.regua strong{display:block;font:600 var(--t2)/1.25 var(--head);margin-bottom:var(--e1)}
+.regua span{color:var(--mut);display:block;max-width:44ch}
+/* 03 Como funciona: linha do tempo. Vertical no celular, horizontal a partir de 1100px */
+.passos{list-style:none;margin:0;padding:0}
+.passos li{position:relative;padding:0 0 var(--e4) var(--e4);border-left:1px solid var(--bord-f)}
+.passos li::before{content:"";position:absolute;left:-.25rem;top:var(--e1);width:var(--e1);height:var(--e1);background:var(--ac)}
+.passos .n{display:block;font:500 var(--t4)/1 var(--mono);margin-bottom:var(--e1)}
+.passos h3{margin-bottom:var(--e1)}.passos p{color:var(--mut);max-width:36ch;margin:0}
+/* 04 Sensores: esquema à esquerda, definições à direita */
+.esq{display:grid;gap:var(--e4)}
+.esq-fig{margin:0;border:1px solid var(--bord-f);background:var(--sup) url("../img/grade.svg");border-radius:var(--r3);overflow:hidden}
+.esq-fig svg{display:block;width:100%;height:auto}
+.sens{margin:0 0 var(--e3);border-top:1px solid var(--bord-f)}
+.sens div{padding:var(--e2) 0;border-bottom:1px solid var(--bord)}
+.sens dt{font-size:var(--t2);font-weight:500;margin-bottom:var(--e1)}.sens dd{margin:0;color:var(--mut);max-width:44ch}
+/* 05 Telas: carrossel largo com barra de controle */
+.carrossel{border:1px solid var(--bord-f);border-radius:var(--r3);background:var(--sup);overflow:hidden}
+.hero svg,.slide svg,.galeria svg,dialog svg{width:100%;height:auto;display:block}
+.slide{margin:0}.slide[hidden]{display:none}
+.slide figcaption{padding:var(--e2);border-top:1px solid var(--bord);color:var(--mut);font-size:var(--t0)}.slide figcaption strong{color:var(--tx);font-weight:500}
+.ctrl{display:flex;gap:var(--e1);align-items:center;flex-wrap:wrap;padding:var(--e1) var(--e2);border-top:1px solid var(--bord)}
+.pts{display:flex;margin-left:auto}
+.pt{width:var(--alvo);height:var(--alvo);background:none;border:0;position:relative;cursor:pointer}
+.pt::before{content:"";position:absolute;left:var(--e1);right:var(--e1);top:1.25rem;border-top:2px solid var(--bord-f)}
+.pt[aria-current=true]::before{border-top-color:var(--ac);border-top-width:4px;top:1.125rem}
+/* 06 Perfis: lista de definições em duas colunas */
+.papeis{margin:0;border-top:1px solid var(--bord-f)}
+.papeis div{display:grid;gap:var(--e1);padding:var(--e3) 0;border-bottom:1px solid var(--bord)}
+.papeis dt{font:600 var(--t2)/1.25 var(--head)}.papeis dd{margin:0;color:var(--mut);max-width:52ch}
+/* 07 FAQ: título à esquerda, perguntas à direita, só divisores */
+.faq{display:grid;gap:var(--e2)}.faq .sec-h{margin-bottom:var(--e2);align-self:start}
+.acc{list-style:none;padding:0;margin:0;border-top:1px solid var(--bord-f)}
+.acc li{border-bottom:1px solid var(--bord)}.acc h3{font:inherit;letter-spacing:0}
+.acc button{width:100%;text-align:left;min-height:3.5rem;padding:var(--e1) 0;background:transparent;color:var(--tx);font:500 var(--t1)/1.5 var(--sans);border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--e2)}
+.acc button::after{content:"+";font:400 var(--t2)/1 var(--mono)}.acc button[aria-expanded=true]::after{content:"−"}
+.acc li div{padding:0 0 var(--e2);max-width:60ch;color:var(--mut)}.acc li div p{margin:0}
+/* Chamada final: faixa escura que fecha a página inicial */
+.cta{background:var(--tx);color:var(--bg);padding-block:var(--e8)}
+.cta h2{font-size:var(--t4);max-width:18em;margin-bottom:var(--e2)}.cta p{max-width:52ch;margin:0}
+.cta .acoes{margin:var(--e4) 0 0}.cta .link{color:var(--bg)}
+.cta .btn{background:var(--bg);border-color:var(--bg);color:var(--tx)}
+.cta .btn:hover{background:var(--ac-f);border-color:var(--ac-f);color:var(--tx)}
+.cta :focus-visible{outline-color:var(--bg)}
+body[data-pag=index] footer.rod{margin-top:0}
+/* Cabeçalho das páginas internas, com curvas de nível */
+.cab{background:var(--bg) url("../img/contornos.svg") right center/auto 100% no-repeat;border-bottom:1px solid var(--bord);padding-block:var(--e8) var(--e6)}
+.cab h1{font-size:var(--t4);margin-bottom:var(--e2)}.cab p{max-width:48ch;color:var(--mut);margin:0}
+/* Galeria, abas e tabelas do produto */
+.galeria{display:grid;gap:var(--e2);grid-template-columns:repeat(auto-fill,minmax(16rem,1fr))}
+.galeria button{background:var(--sup);border:1px solid var(--bord);border-radius:var(--r2);padding:var(--e1);cursor:pointer;color:var(--tx);font:inherit;text-align:left}
+.galeria button:hover{border-color:var(--ac)}.galeria strong{display:block;margin-top:var(--e1);font-weight:500}
+dialog .ctrl{margin-top:var(--e2);padding:var(--e2) 0 0}
+[role=tablist]{display:flex;gap:var(--e1);margin:var(--e2) 0 var(--e3);border-bottom:1px solid var(--bord)}
+[role=tab]{min-height:var(--alvo);padding:0 var(--e2);border:0;border-bottom:2px solid transparent;background:transparent;color:var(--mut);font:500 var(--t1)/1 var(--sans);cursor:pointer}
+[role=tab].ativo{color:var(--tx);border-bottom-color:var(--ac)}
+.recursos{list-style:none;margin:0;padding:0;border-top:1px solid var(--bord-f)}
+.recursos li{display:flex;justify-content:space-between;gap:var(--e2);align-items:center;padding:var(--e2) 0;border-bottom:1px solid var(--bord)}
+.cmp th,.cmp td{font-size:var(--t0)}.cmp thead th{font:500 var(--t-1)/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.cmp td:last-child,.cmp th:last-child{border-left:1px solid var(--ac);border-right:1px solid var(--ac)}.cmp thead th:last-child{border-top:1px solid var(--ac)}.cmp tbody tr:last-child td:last-child{border-bottom:1px solid var(--ac)}
+/* Contato e entrar */
+.pg2{display:grid;gap:var(--e6);padding-block:var(--e6) 0}
+.campos{display:grid;gap:0 var(--e3)}.campos .largo{grid-column:1/-1}
+.perfis{list-style:none;margin:0;padding:0;border-top:1px solid var(--bord-f)}
+.perfis li{display:grid;gap:var(--e2);padding:var(--e3) 0;border-bottom:1px solid var(--bord);align-items:center}
+.perfis h2{font-size:var(--t3);margin-bottom:var(--e1)}.perfis p{margin:0;color:var(--mut);max-width:44ch}
+/* 768px: header horizontal; hero ganha painel largo; listas viram duas colunas */
+@media (min-width:768px){
+  .barra .logo{margin-right:auto}#nav{order:1}#btn-ac,#btn-lang{order:2}
+  .hero-g{padding-top:var(--e12)}
+  .papeis div{grid-template-columns:1fr 2fr;gap:var(--e4)}
+  .hero .hero-fig svg{width:100%}
+  .sol>li{grid-template-columns:var(--e4) minmax(0,1fr) minmax(0,1fr);column-gap:var(--e3)}
+  .sol h3{grid-column:2}.sol p{grid-column:2}.sol .leitura{grid-column:3;grid-row:1/span 2;align-self:center;margin:0}
+  .campos{grid-template-columns:repeat(2,1fr)}
+  .perfis li{grid-template-columns:1fr 2fr auto;gap:var(--e3)}
+}
+/* 1100px: duas colunas assimétricas, timeline horizontal, colunas lado a lado */
+@media (min-width:1100px){
+  section.sec{padding-block:var(--e12)}
+  .hero-g{grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:end;gap:var(--e6)}
+  .hero-tx{padding-bottom:var(--e6)}
+  .hero h1{font-size:3.25rem}
+  .sol>li{grid-template-columns:var(--e4) minmax(0,4fr) minmax(0,4fr) minmax(0,4fr);align-items:center}
+  .sol h3{grid-column:2}.sol p{grid-column:3;grid-row:1}.sol .leitura{grid-column:4;grid-row:1}
+  .cta-g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--e6);align-items:end}
+  .cta .acoes{margin:0;justify-content:flex-end}
+  .edit{grid-template-columns:7fr 5fr;gap:var(--e8);align-items:start}
+  .passos{display:grid;grid-template-columns:repeat(5,1fr)}
+  .passos li{border-left:0;border-top:1px solid var(--bord-f);padding:var(--e3) var(--e3) 0 0}
+  .passos li::before{left:0;top:-.25rem}
+  .esq{grid-template-columns:7fr 5fr;gap:var(--e8);align-items:center}
+  .faq{grid-template-columns:4fr 8fr;gap:var(--e8)}
+  .pg2{grid-template-columns:4fr 7fr;gap:var(--e8)}
+}
+.campos{padding:var(--e3)}

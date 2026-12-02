@@ -1,0 +1,18 @@
+/* Formulário de contato. Base = celular; 768px = duas colunas. Usa os tokens de base.css. */
+#form-piloto{padding:var(--e3) var(--e2)}
+.campos-contato{display:grid;grid-template-columns:minmax(0,1fr);gap:0 var(--e3);border:0;margin:0;padding:0;min-width:0}
+.campos-contato .chk{align-items:flex-start}
+.campos-contato .chk label{margin:0}
+.campos-contato:disabled{opacity:.7}
+[aria-invalid=true]{border-color:var(--cr);border-width:2px}
+.isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.falha{border:1px solid var(--cr);border-left-width:4px;border-radius:var(--r2);padding:var(--e2);margin:var(--e3) 0 0}
+#andamento{margin:var(--e2) 0 0}
+#andamento:empty{margin:0}
+#enviar-contato{margin-top:var(--e3);min-height:3.5rem;padding-inline:var(--e3);max-width:100%;line-height:1.25}
+#ok:focus-visible{outline-offset:4px}
+@media (min-width:768px){
+  #form-piloto{padding:var(--e3)}
+  .campos-contato{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .campos-contato .largo{grid-column:1/-1}
+}
